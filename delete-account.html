@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radera konto · MotionLab</title>
+<style>
+  :root { --ink:#16181d; --muted:#5c626d; --line:#e6e8ec; --accent:#2b6cff; --bg:#fbfbfc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 22px 80px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:28px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:-.02em; font-size:20px; }
+  .dot { width:22px; height:22px; border-radius:7px; background:var(--ink); }
+  h1 { font-size:28px; letter-spacing:-.02em; margin:22px 0 6px; }
+  h2 { font-size:18px; margin:32px 0 8px; }
+  p, li { color:#2b2f36; }
+  .meta { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+  ol, ul { padding-left:22px; }
+  li { margin:6px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:16px 0; }
+  .steps { counter-reset:s; list-style:none; padding-left:0; }
+  .steps li { position:relative; padding-left:38px; margin:12px 0; }
+  .steps li::before { counter-increment:s; content:counter(s); position:absolute; left:0; top:-1px; width:26px; height:26px; border-radius:8px; background:var(--ink); color:#fff; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span> MotionLab</div>
+  </header>
+
+  <h1>Radera ditt konto</h1>
+  <p class="meta">Så här tar du bort ditt MotionLab-konto och all tillhörande data.</p>
+
+  <h2>Radera direkt i appen (rekommenderas)</h2>
+  <ol class="steps">
+    <li>Öppna <strong>MotionLab</strong> och gå till fliken <strong>Profil</strong>.</li>
+    <li>Tryck på <strong>inställnings-ikonen</strong> uppe till höger.</li>
+    <li>Välj <strong>Profil &amp; konto</strong>.</li>
+    <li>Tryck på <strong>Radera konto</strong> och bekräfta.</li>
+  </ol>
+  <p>Ditt konto och all data raderas omedelbart och permanent.</p>
+
+  <h2>Radera utan appen</h2>
+  <p>Om du inte har appen installerad kan du begära radering genom att mejla
+  <a href="mailto:support@jtec.io?subject=Radera%20mitt%20MotionLab-konto">support@jtec.io</a> från den
+  e-postadress som är kopplad till ditt konto. Vi bekräftar och genomför raderingen inom <strong>30 dagar</strong>.</p>
+
+  <h2>Vad som raderas</h2>
+  <div class="card">
+    <ul>
+      <li>Ditt konto och din profil (namn, e-post).</li>
+      <li>Alla dina pass — styrke­pass, löppass och GPS-rutter.</li>
+      <li>Puls, steg och annan pass-statistik som sparats.</li>
+      <li>Dina community-inlägg, kommentarer, gilla-markeringar och följningar.</li>
+      <li>Ditt deltagande i utmaningar, dina publicerade segment och dina tider på topplistor.</li>
+      <li>Personliga rekord och sparade pass.</li>
+    </ul>
+  </div>
+
+  <h2>Vad som sparas</h2>
+  <p>Ingenting. När kontot raderas tas all din personliga data bort permanent från våra system och kan inte
+  återställas. Vi behåller inga säkerhetskopior av personuppgifter efter radering.</p>
+
+  <footer>© 2026 MotionLab · <a href="privacy.html">Integritetspolicy</a></footer>
+</div>
+</body>
+</html>

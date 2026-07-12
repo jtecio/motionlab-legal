@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integritetspolicy · MotionLab</title>
+<style>
+  :root { --ink:#16181d; --muted:#5c626d; --line:#e6e8ec; --accent:#2b6cff; --bg:#fbfbfc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 22px 80px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:28px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:-.02em; font-size:20px; }
+  .dot { width:22px; height:22px; border-radius:7px; background:var(--ink); }
+  h1 { font-size:28px; letter-spacing:-.02em; margin:22px 0 6px; }
+  h2 { font-size:18px; letter-spacing:-.01em; margin:34px 0 8px; }
+  p, li { color:#2b2f36; }
+  .muted { color:var(--muted); }
+  .meta { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+  ul { padding-left:20px; }
+  li { margin:5px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:14px 0; }
+  code { background:#f0f1f4; padding:1px 6px; border-radius:5px; font-size:14px; }
+  footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="dot"></span> MotionLab</div>
+  </header>
+
+  <h1>Integritetspolicy</h1>
+  <p class="meta">Gäller för appen MotionLab (Android). Senast uppdaterad: 4 juli 2026.</p>
+
+  <p>MotionLab (”appen”, ”vi”) är en tränings-app för styrka och löpning. Den här policyn beskriver vilka
+  personuppgifter vi samlar in, varför, och vilka rättigheter du har. Vi säljer aldrig dina uppgifter och
+  visar ingen reklam.</p>
+
+  <h2>1. Personuppgiftsansvarig</h2>
+  <p>Ansvarig för behandlingen är utvecklaren av MotionLab. Kontakt:
+  <a href="mailto:support@jtec.io">support@jtec.io</a>.</p>
+
+  <h2>2. Vilka uppgifter vi samlar in</h2>
+  <div class="card">
+    <strong>Kontouppgifter</strong>
+    <ul>
+      <li>E-postadress och visningsnamn — när du registrerar dig med e-post eller loggar in med Google.</li>
+    </ul>
+    <strong>Träningsdata</strong>
+    <ul>
+      <li>Styrkepass: övningar, set, reps och vikt.</li>
+      <li>Löppass: sträcka, tid, tempo, höjdmeter, splittar samt din <strong>GPS-rutt</strong>.</li>
+    </ul>
+    <strong>Hälsa &amp; sensorer</strong>
+    <ul>
+      <li><strong>Puls</strong> — läses via Health Connect från din kopplade klocka/band, för att visa puls under och efter passet.</li>
+      <li><strong>Steg / kadens</strong> — via telefonens stegräknare (aktivitetsigenkänning).</li>
+    </ul>
+    <strong>Plats</strong>
+    <ul>
+      <li>Exakt plats, inklusive i bakgrunden under ett aktivt löppass, för att spåra din rutt. Spårningen sker
+      via en förgrundstjänst med en notis, och endast medan ett pass pågår.</li>
+    </ul>
+    <strong>Community</strong>
+    <ul>
+      <li>Delade pass, kommentarer, gilla-markeringar (kudos), följningar, deltagande i utmaningar samt
+      publicerade rutter/segment och tider på topplistor.</li>
+    </ul>
+  </div>
+
+  <h2>3. Hur vi använder uppgifterna</h2>
+  <ul>
+    <li>Leverera appens funktioner: logga pass, visa din historik, statistik och kartor.</li>
+    <li>Community-funktioner du själv väljer: dela pass, utmaningar, segment och topplistor.</li>
+    <li>Räkna ut framsteg i utmaningar utifrån dina egna pass.</li>
+  </ul>
+  <p class="muted">Rättslig grund (GDPR): fullgörande av avtal (för att appen ska fungera) och samtycke
+  (för plats- och hälsobehörigheter, som du när som helst kan återkalla i systeminställningarna).</p>
+
+  <h2>4. Health Connect</h2>
+  <p>Appen läser <strong>puls</strong> och <strong>steg</strong> via Android Health Connect och skriver
+  träningspass (exercise) dit. Dessa hälsouppgifter används endast för att visa din pass-statistik i appen,
+  delas inte med tredje part för reklam, och överförs aldrig vidare. Du kan när som helst återkalla åtkomsten
+  i Health Connect-inställningarna.</p>
+
+  <h2>5. Platsdata</h2>
+  <p>Bakgrundsplats används uteslutande för att spåra din löprutt medan ett pass pågår. Vi spårar dig inte
+  när inget pass är igång och använder inte platsen för annonsering.</p>
+
+  <h2>6. Var uppgifterna lagras &amp; vilka som behandlar dem</h2>
+  <p>Dina uppgifter lagras hos <strong>Supabase</strong> (databas och inloggning). <strong>Google Sign-In</strong>
+  används om du väljer att logga in med Google. Vi anlitar inga andra tredjeparter och delar inte dina
+  uppgifter för marknadsföring.</p>
+
+  <h2>7. Lagringstid &amp; radering</h2>
+  <p>Vi sparar dina uppgifter så länge du har ett konto. Du kan <strong>radera ditt konto och all din data</strong>
+  direkt i appen: <em>Profil → Inställningar → Profil &amp; konto → Radera konto</em>. Raderingen tar bort din
+  profil, dina pass, rutter, inlägg, kommentarer, utmaningar och segment. Se även vår
+  <a href="delete-account.html">sida om kontoborttagning</a>.</p>
+
+  <h2>8. Dina rättigheter</h2>
+  <ul>
+    <li>Få tillgång till, rätta eller radera dina uppgifter.</li>
+    <li>Återkalla samtycke (plats/hälsa) i systeminställningarna.</li>
+    <li>Dataportabilitet och att invända mot behandling.</li>
+  </ul>
+  <p>Kontakta <a href="mailto:support@jtec.io">support@jtec.io</a> för att utöva dina rättigheter.</p>
+
+  <h2>9. Barn</h2>
+  <p>MotionLab är inte avsedd för barn under 13 år och vi samlar inte medvetet in uppgifter från barn.</p>
+
+  <h2>10. Säkerhet</h2>
+  <p>All trafik krypteras (HTTPS). Åtkomst till din data skyddas av radnivå-säkerhet (Row Level Security), så
+  att endast du kommer åt dina privata pass.</p>
+
+  <h2>11. Ändringar</h2>
+  <p>Vi kan uppdatera policyn. Väsentliga ändringar meddelas i appen eller via denna sida med nytt datum.</p>
+
+  <h2>12. Kontakt</h2>
+  <p>Frågor? Mejla <a href="mailto:support@jtec.io">support@jtec.io</a>.</p>
+
+  <footer>© 2026 MotionLab · <a href="delete-account.html">Radera konto</a></footer>
+</div>
+</body>
+</html>
